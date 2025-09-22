@@ -1,0 +1,71 @@
+* {
+    margin : 0px;
+    padding : 0px;
+    text-align: center;
+}
+h1 {
+    height: 100px;
+    background-color: rgb(1, 1, 41);
+    color : white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    display : flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.choice {
+    margin-top : 60px;
+    margin-right : 30px;
+    height : 150px;
+    width : 150px;
+    border-radius: 50%;
+}
+
+.choice:hover {
+    border : 10px solid black;
+    cursor : pointer;
+}
+ 
+#stone {
+    background-image: url("rock.png");
+    background-size: cover;
+}
+#paper {
+    background-image: url("paper.png");
+    background-size: cover;
+}
+#scissors {
+    background-image: url("scissors.png");
+    background-size: cover;
+}
+
+.scoreBoard {
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    gap : 5rem;
+    margin-top : 40px;
+}
+#user, #comp {
+    font-size: 4rem;
+}
+
+.msg-box {
+    margin-top : 5rem;
+}
+#msg {
+    background-color: rgb(2, 2, 48);
+    color : white;
+    font-size : 2rem;
+    display: inline;
+    padding : 1rem;
+    border-radius: 15px;
+}
+
+
